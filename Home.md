@@ -12,3 +12,4 @@ hello world
 		gcc -c hello.s -o hello.o
 ## 链接为可执行文件:
 		gcc hello.o -o hello
+### lds
